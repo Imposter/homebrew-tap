@@ -1,6 +1,6 @@
 cask "wingman" do
-  version "1.1.0"
-  sha256 "cbf6726ce704c34df3cc00defca7d9a667436865fa1adfcba8b5a34ad54ce711"
+  version "1.1.1"
+  sha256 "9f4ba64d3228179bfe2149277cb68bfade9f76899ab0f545c908ad24140ade7c"
 
   url "https://github.com/Imposter/wingman/releases/download/v#{version}/Wingman-#{version}.dmg"
   name "Wingman"
